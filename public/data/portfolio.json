@@ -582,5 +582,39 @@
       "type": "code",
       "link": "#"
     }
+  ],
+  "trustedBy": [
+    {
+      "name": "Facebook",
+      "icon": "facebook"
+    },
+    {
+      "name": "YouTube",
+      "icon": "youtube"
+    },
+    {
+      "name": "Google",
+      "icon": "google"
+    },
+    {
+      "name": "WhatsApp",
+      "icon": "whatsapp"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin"
+    },
+    {
+      "name": "TikTok",
+      "icon": "tiktok"
+    }
   ]
 }
