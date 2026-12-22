@@ -8,6 +8,7 @@ import Container from "../../components/Container.astro";
 import PortfolioImage from "../../components/PortfolioImage.astro";
 import StepIcon from "../../components/StepIcon.astro";
 import BentoCard from "../../components/BentoCard.astro";
+import BackLink from "../../components/BackLink.astro";
 
 export function getStaticPaths() {
   return (data.caseStudies || []).map((study: any) => ({
@@ -37,13 +38,7 @@ const heroGridImages = [study.heroImage || study.thumbnail].filter(
       <div class="absolute inset-0 opacity-[0.08] dark:opacity-[0.1]" aria-hidden="true" style="z-index: -1; background-image: linear-gradient(to right, var(--fg) 1px, transparent 1px), linear-gradient(to bottom, var(--fg) 1px, transparent 1px); background-size: 80px 80px;"></div>
       <Container>
         <div class="flex flex-wrap items-center gap-3 mb-8 relative z-10">
-          <a
-            href="/work"
-            class="text-xs no-underline transition-colors duration-200"
-            style="color: var(--fg-muted);"
-            onmouseover="this.style.color='var(--fg)'"
-            onmouseout="this.style.color='var(--fg-muted)'">← Retour</a
-          >
+          <BackLink href="/work" fr="Retour" en="Back" />
           <span class="text-xs" style="color: var(--fg-muted);">·</span>
           <span class="text-xs font-mono" style="color: var(--fg-muted);"
             >{study.year}</span
