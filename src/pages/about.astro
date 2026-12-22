@@ -157,7 +157,7 @@ const socials = (profile.socials || {}) as Record<string, string>;
             >
               <span
                 data-fr={profile.bio}
-                data-en="Passionate designer with 5+ years of experience in graphic design, UI/UX and frontend development. We turn complex ideas into elegant and intuitive interfaces."
+                data-en="Passionate designer with 2+ years of experience in graphic design, UI/UX and frontend development. We turn complex ideas into elegant and intuitive interfaces."
                 >{profile.bio}</span
               >
             </p>
@@ -465,7 +465,8 @@ const socials = (profile.socials || {}) as Record<string, string>;
   .about-photo img {
     display: block;
     border-radius: 8px;
-    object-position: center 20%;
+    object-position: center top;
+    transform: translateY(52px);
   }
   .about-wave {
     position: absolute;

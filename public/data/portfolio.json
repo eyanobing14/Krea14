@@ -4,7 +4,7 @@
     "title": "Graphic Designer · UI/UX · Fullstack Dev",
     "tagline": "Nous concevons des expériences numériques qui marquent.",
     "taglineEn": "We create digital experiences that leave a mark.",
-    "bio": "Designer passionné avec 5+ ans d'expérience en design graphique, UI/UX et développement fullstack. Nous transformons des idées complexes en interfaces élégantes et intuitives.",
+    "bio": "Designer passionné avec 2+ ans d'expérience en design graphique, UI/UX et développement fullstack. Nous transformons des idées complexes en interfaces élégantes et intuitives.",
     "email": "exaubing@gmail.com",
     "location": "Burundi/Gitega",
     "availability": "Disponible pour freelance",
@@ -32,10 +32,10 @@
     },
     {
       "id": "frontend",
-      "title": "Développement Frontend",
-      "description": "Sites web performants avec React, Astro, Tailwind. Du pixel-perfect au code propre.",
+      "title": "Développement Fullstack",
+      "description": "Sites et applications complets : interfaces soignées, API, bases de données et paiements. Du design au backend, un seul interlocuteur.",
       "icon": "code",
-      "descriptionEn": "High-performance websites with React, Astro, Tailwind. From pixel-perfect to clean code."
+      "descriptionEn": "Complete websites and applications: polished interfaces, APIs, databases and payments. From design to backend, one single partner."
     },
     {
       "id": "logo",
@@ -47,334 +47,335 @@
   ],
   "caseStudies": [
     {
-      "slug": "leagues-quiz-competitions",
-      "title": "TheSA Leagues · Compétitions de quiz",
+      "slug": "kwetukrea",
+      "title": "KwetuKrea · Répertoire local RDC",
+      "titleEn": "KwetuKrea · Local Directory for DRC",
+      "category": "Fullstack Dev · Web Platform",
+      "year": "2026",
+      "role": "Frontend & Backend",
+      "roleEn": "Frontend & Backend",
+      "thumbnail": "/assets/thumb-iPhone_Mockup_3.jpg",
+      "heroImage": "/assets/hero-Capture_d__cran_2026-12-22_114349.png",
+      "heroColor": "#f4f2fb",
+      "site": "https://kwetu-krea-eight.vercel.app/",
+      "contributors": [
+        {
+          "login": "eyanobing14",
+          "name": "ExauEyano",
+          "color": "#1f6feb"
+        }
+      ],
+      "description": "Un répertoire indépendant des sites, services et outils utiles en RDC et dans les Grands Lacs. Des fiches claires et sourcées pour trouver une adresse et comprendre ce qu'elle propose.",
+      "descriptionEn": "An independent directory of useful websites, services and tools in the DRC and the Great Lakes region. Clear, sourced listings to find a place and understand what it offers.",
+      "challenge": "Chercher un hôtel, un service ou un site utile en RDC oblige à sauter d'une source à l'autre. Les informations sont dispersées, parfois anciennes, et il est difficile de savoir ce qui est vérifié.",
+      "challengeEn": "Looking for a hotel, a service or a useful website in the DRC means jumping from one source to another. Information is scattered, sometimes outdated, and it is hard to know what has been checked.",
+      "solution": "KwetuKrea rassemble les bonnes adresses dans un répertoire simple. Chaque fiche montre l'essentiel, la ville, la catégorie et ses sources. La recherche par nom, activité ou lieu mène droit à la bonne page. Le guide commence par l'est de la RDC et la région des Grands Lacs, puis s'élargit au fil des fiches vérifiées. Un mode clair et un mode sombre gardent la lecture confortable à toute heure.",
+      "solutionEn": "KwetuKrea gathers useful places in one simple directory. Each listing shows the essentials, the city, the category and its sources. Search by name, activity or place leads straight to the right page. The guide starts with eastern DRC and the Great Lakes region, then grows as listings are checked. A light mode and a dark mode keep reading comfortable at any time.",
+      "stats": [
+        {
+          "value": "41",
+          "label": "Fiches publiées",
+          "labelEn": "Published listings"
+        },
+        {
+          "value": "29",
+          "label": "Organisations référencées",
+          "labelEn": "Organisations listed"
+        },
+        {
+          "value": "12",
+          "label": "Catégories pour explorer",
+          "labelEn": "Categories to explore"
+        },
+        {
+          "value": "1",
+          "label": "Recherche simple et directe",
+          "labelEn": "One simple search"
+        }
+      ],
+      "architecture": {
+        "text": "Le site est pensé comme un guide que l'on consulte vite. La page d'accueil montre tout de suite la recherche, les catégories et les ajouts récents. Chaque fiche réunit le nom, la description, la ville et les liens utiles. Les couleurs et la typographie s'adaptent au mode clair comme au mode sombre, et la mise en page reste lisible sur mobile. L'ensemble reste léger et rapide à charger.",
+        "textEn": "The site is designed like a guide you check quickly. The home page shows search, categories and recent additions right away. Each listing brings together the name, description, city and useful links. Colours and typography adapt to light and dark modes, and the layout stays readable on mobile. The whole site stays light and fast to load.",
+        "stack": [
+          "Design d'interface",
+          "Expérience utilisateur",
+          "Web Design",
+          "Astro"
+        ]
+      },
+      "flow": [
+        {
+          "text": "Comprendre le besoin : trouver facilement des sites et services fiables en RDC",
+          "image": ""
+        },
+        {
+          "text": "Organiser le répertoire en catégories claires : hôtellerie, tourisme, finance, santé, médias",
+          "image": ""
+        },
+        {
+          "text": "Écrire des fiches courtes et sourcées, utiles pour décider vite",
+          "image": ""
+        },
+        {
+          "text": "Placer la recherche au centre de la page d'accueil",
+          "image": ""
+        },
+        {
+          "text": "Soigner la lecture en mode clair et en mode sombre, sur mobile comme sur ordinateur",
+          "image": ""
+        },
+        {
+          "text": "Ouvrir le catalogue aux contributions pour l'enrichir au fil des vérifications",
+          "image": ""
+        }
+      ],
+      "results": [
+        "Un répertoire clair de 41 fiches et 29 organisations",
+        "Une recherche immédiate et des catégories faciles à parcourir",
+        "Des fiches sourcées qui montrent où vérifier chaque information",
+        "Un site lisible de jour comme de nuit, sur tous les écrans"
+      ],
+      "tags": [
+        "Direction artistique",
+        "UI/UX Design",
+        "Web Design",
+        "Recherche"
+      ],
+      "tagsEn": [
+        "Art direction",
+        "UI/UX Design",
+        "Web Design",
+        "Search"
+      ],
+      "github": "https://github.com/eyanobing14/KwetuKrea"
+    },
+    {
+      "slug": "algokrea",
+      "title": "AlgoKrea · Trading algorithmique MT5",
+      "titleEn": "AlgoKrea · Algorithmic Trading Platform for MT5",
       "category": "Fullstack Dev · Web App",
       "year": "2026",
-      "thumbnail": "/assets/thumb-ChatGPT_Image_10_sept._2026__14_56_25.png",
-      "heroImage": "/assets/hero-ChatGPT_Image_10_sept._2026__14_56_25.png",
+      "thumbnail": "/assets/thumb-algokreamock1.jpg",
+      "heroImage": "/assets/hero-1.jpg",
+      "heroColor": "#0b0b12",
+      "description": "La plateforme qui transforme une stratégie de trading en Expert Advisor MetaTrader 5 : lire le marché dans Chart View, rejouer les séances, tester une idée en virtuel, puis la transformer en règles sans écrire une seule ligne de code et la valider dans MT5.",
+      "descriptionEn": "The platform that turns a trading strategy into a MetaTrader 5 Expert Advisor: read the market in Chart View, replay sessions, test an idea virtually, then turn it into rules without writing a single line of code and validate it in MT5.",
+      "challenge": "Pour automatiser une stratégie sur MetaTrader 5, il faut écrire en MQL5. Peu de traders maîtrisent ce langage. Les idées restent donc dans un carnet, les backtests ne sont jamais lancés et les décisions se prennent au ressenti. Et quand un test existe, comparer deux réglages oblige à ouvrir MetaEditor et à lire des rapports bruts.",
+      "challengeEn": "Automating a strategy on MetaTrader 5 means writing MQL5. Few traders know that language. So ideas stay in a notebook, backtests never run and decisions are made on gut feeling. And when a test exists, comparing two settings means opening MetaEditor and reading raw reports.",
+      "solution": "AlgoKrea réunit tout dans une seule plateforme. Chart View sert à lire le marché : chandeliers, dessins, niveaux, mesures, rejeu d'une séance barre par barre et trading virtuel pour tester une idée sans risquer d'argent. Ensuite, un éditeur guidé transforme la méthode en règles : structure, momentum, horaires et gestion du risque, sans écrire de code. La plateforme génère puis compile l'Expert Advisor. Un agent installé sur le PC lance le backtest dans MetaTrader 5. Un comparateur montre jusqu'à 10 réglages côte à côte, et l'EA compilé s'exporte avec ses paramètres.",
+      "solutionEn": "AlgoKrea brings everything into one platform. Chart View is for reading the market: candlesticks, drawings, levels, measurements, bar-by-bar session replay and virtual trading to test an idea without risking money. Then a guided editor turns the method into rules: structure, momentum, sessions and risk management, with no code to write. The platform generates and compiles the Expert Advisor. An agent installed on the PC runs the backtest inside MetaTrader 5. A comparator shows up to 10 settings side by side, and the compiled EA exports with its parameters.",
+      "stats": [
+        {
+          "value": "0",
+          "label": "Ligne de code à écrire",
+          "labelEn": "Lines of code to write"
+        },
+        {
+          "value": "6",
+          "label": "Outils dans une seule session",
+          "labelEn": "Tools in a single session"
+        },
+        {
+          "value": "10",
+          "label": "Instruments par EA",
+          "labelEn": "Instruments per EA"
+        },
+        {
+          "value": ".ex5",
+          "label": "Export prêt pour MT5",
+          "labelEn": "Export ready for MT5"
+        }
+      ],
+      "architecture": {
+        "text": "AlgoKrea repose sur trois briques qui se partagent le travail. Le navigateur porte la plateforme : Chart View, l'éditeur guidé, les projets et l'historique. Le serveur central garde les comptes, les stratégies, leurs versions et le catalogue de paramètres ; il relie aussi la plateforme au poste de l'utilisateur. L'agent Desktop vit sur la machine Windows : il garde un coffre local avec les brouillons et les points de reprise, conduit les backtests dans le Strategy Tester de MetaTrader 5, puis ne renvoie que les rapports. Les stratégies restent donc chez le trader jusqu'à leur enregistrement officiel. L'ensemble reste volontairement sobre et économe.",
+        "textEn": "AlgoKrea relies on three parts that share the work. The browser carries the platform: Chart View, the guided editor, projects and history. The central server keeps accounts, strategies, their versions and the parameter catalogue; it also links the platform to the user's machine. The Desktop agent lives on the Windows machine: it keeps a local vault with drafts and resume points, runs backtests in the MetaTrader 5 Strategy Tester, then sends back only reports. Strategies therefore stay with the trader until their official save. The whole setup stays deliberately sober and economical.",
+        "stack": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "FastAPI",
+          "PostgreSQL",
+          "Agent Desktop",
+          "MQL5"
+        ]
+      },
+      "flow": [
+        {
+          "text": "Lire le marché : rassembler chandeliers, dessins, niveaux, réticule et mesures dans un seul espace de travail",
+          "image": ""
+        },
+        {
+          "text": "Rejouer une séance barre par barre et éprouver ses décisions en trading virtuel",
+          "image": ""
+        },
+        {
+          "text": "Transformer une méthode en règles : structure, momentum, horaires et risque, sans écrire de code",
+          "image": ""
+        },
+        {
+          "text": "Générer et compiler l'Expert Advisor, puis le tester dans le Strategy Tester de MetaTrader 5",
+          "image": ""
+        },
+        {
+          "text": "Comparer les configurations sur le profit, le drawdown, le profit factor et le win rate",
+          "image": ""
+        },
+        {
+          "text": "Exporter l'EA compilé et ses paramètres, puis suivre l'évolution dans l'historique",
+          "image": ""
+        }
+      ],
+      "results": [
+        "Un Expert Advisor prêt pour MT5, sans écrire une ligne de code",
+        "Une lecture du marché complète : analyse, Bar Replay et trading virtuel",
+        "Des backtests exécutés chez le trader, dans son propre MetaTrader 5",
+        "Des stratégies gardées en local jusqu'à leur enregistrement officiel"
+      ],
+      "tags": [
+        "Next.js 15",
+        "FastAPI",
+        "AWS",
+        "PostgreSQL",
+        "Trading"
+      ],
+      "tagsEn": [
+        "Next.js 15",
+        "FastAPI",
+        "AWS",
+        "PostgreSQL",
+        "Trading"
+      ],
+      "role": "Frontend & Backend",
+      "roleEn": "Frontend & Backend",
+      "site": "https://algokrea.com/",
+      "github": "https://github.com/UyohFx/algokrea-aws",
+      "contributors": [
+        {
+          "login": "UyohFx",
+          "name": "Uyoh Fx",
+          "color": "#21262d"
+        },
+        {
+          "login": "eyanobing14",
+          "name": "ExauEyano",
+          "color": "#1f6feb"
+        }
+      ]
+    },
+    {
+      "slug": "thesa",
+      "title": "TheSA · Plateforme communautaire & trading",
+      "titleEn": "TheSA · Community & Trading Platform",
+      "category": "Fullstack Dev · Web Platform",
+      "year": "2026",
+      "role": "Frontend & Backend",
+      "roleEn": "Frontend & Backend",
+      "thumbnail": "/assets/thumb-TheSA.jpg",
+      "heroImage": "/assets/hero-Capture_d__cran_2026-12-22_100539.png",
       "heroColor": "#151515",
-      "description": "Le terrain de jeu qui transforme l'apprentissage en compétition : quiz chronométrés, classements live et cartes de révision pour plus de 300 étudiants de la communauté TheSA.",
-      "descriptionEn": "The playground that turns learning into competition: timed quizzes, live rankings and revision cards for 300+ students in the TheSA community.",
-      "challenge": "300 étudiants qui veulent apprendre, mais aucun moyen de mesurer qui avance. Les quiz papier tombaient dans l'oubli, les révisions sans objectif se perdaient dans le bruit. La communauté avait soif de défi, mais rien ne structurait cette énergie.",
-      "challengeEn": "300 students hungry to learn, but no way to measure who's making progress. Paper quizzes were forgotten, revisions without goals dissolved into noise. The community craved challenge, but nothing channeled that energy.",
-      "solution": "Nous avons conçu une plateforme de compétition complète : quiz chronométrés avec scoring automatisé, vérification par checker, cartes de révision navigables, classements en temps réel et historique des tentatives. L'apprentissage devient un sport.",
-      "solutionEn": "We designed a complete competition platform: timed quizzes with automated scoring, checker-based verification, browsable revision cards, real-time rankings and full attempt history. Learning becomes a sport.",
-      "results": [
-        "Correcteur automatique : zéro erreur manuelle",
-        "Classements live + historique des tentatives",
-        "Import/export de questions et cartes de révision",
-        "Adoption massive par la communauté d'étudiants"
+      "site": "https://thesa.pro/",
+      "github": "https://github.com/UyohFx/The-SA-AWS",
+      "description": "La plateforme tout-en-un de la communauté TheSA : apprendre, s'entraîner, suivre ses robots et gérer son activité au même endroit. Une expérience pensée pour rester simple, du premier clic jusqu'au paiement.",
+      "descriptionEn": "The all-in-one platform of the TheSA community: learn, practise, follow your robots and manage your activity in one place. An experience designed to stay simple, from the first click to the payment.",
+      "challenge": "Les membres devaient jongler entre plusieurs outils : les cours d'un côté, les quiz de l'autre, les robots et les paiements à la main. Chacun cherchait l'information, et l'équipe perdait du temps à tout suivre.",
+      "challengeEn": "Members had to juggle several tools: courses on one side, quizzes on the other, robots and payments handled by hand. Everyone looked for information, and the team lost time tracking it all.",
+      "solution": "Une seule plateforme réunit tout le parcours : des cours avec quiz intégrés, des ligues de révision pour s'entraîner, un journal de trading lisible, un catalogue de robots avec leurs licences, et un espace pour les partenaires. Chaque rôle a son espace dédié. Les paiements se font en crypto, et l'accès s'ouvre tout seul. Un bot Telegram accompagne les membres, et les vidéos restent protégées.",
+      "solutionEn": "One platform brings the whole journey together: courses with built-in quizzes, revision leagues to practise, a clear trading journal, a robot catalogue with licences, and a space for partners. Each role has its own space. Payments are made in crypto, and access opens by itself. A Telegram bot supports members, and videos stay protected.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "Seul compte pour tout le parcours",
+          "labelEn": "One account for the whole journey"
+        },
+        {
+          "value": "4",
+          "label": "Espaces dédiés à chaque rôle",
+          "labelEn": "Spaces dedicated to each role"
+        },
+        {
+          "value": "2",
+          "label": "Réseaux de paiement simples",
+          "labelEn": "Simple payment networks"
+        },
+        {
+          "value": "0",
+          "label": "Accès à ouvrir à la main",
+          "labelEn": "Access opened by hand"
+        }
       ],
+      "architecture": {
+        "text": "La plateforme est pensée autour de trois idées simples. Le site reste rapide et lisible sur tous les écrans, avec des espaces séparés pour les étudiants, les administrateurs et les partenaires. Une seule base relie les cours, les paiements, les licences et les commissions, pour que tout le monde voie la même information. Les tâches répétitives sont automatiques : vérifier un paiement, ouvrir un accès, rappeler une échéance. Les vidéos sont protégées, et chaque rôle voit seulement ce qui le concerne.",
+        "textEn": "The platform is built on three simple ideas. The site stays fast and readable on every screen, with separate spaces for students, administrators and partners. One database links courses, payments, licences and commissions, so everyone sees the same information. Repetitive tasks are automatic: check a payment, open access, remind of an expiry date. Videos are protected, and each role sees only what concerns it.",
+        "stack": [
+          "Next.js",
+          "Flask",
+          "Node.js",
+          "AWS",
+          "PostgreSQL",
+          "Telegram Bot"
+        ]
+      },
       "flow": [
         {
-          "text": "Analyse des besoins : formats de quiz compétitifs et mapping des questions",
+          "text": "Comprendre le parcours d'un membre, de l'inscription jusqu'à l'accès aux cours",
           "image": ""
         },
         {
-          "text": "Concevoir la structure des quiz, des tentatives et des révisions",
+          "text": "Imaginer des espaces clairs pour chaque rôle : étudiant, admin et partenaire",
           "image": ""
         },
         {
-          "text": "Automatiser le scoring et la vérification des réponses",
+          "text": "Réunir cours, quiz et ligues pour encourager la régularité",
           "image": ""
         },
         {
-          "text": "Interface de compétition : chronomètre, progression et feedback instantané",
+          "text": "Rendre le journal de trading lisible et utile au quotidien",
           "image": ""
         },
         {
-          "text": "Panneau de classement avec historique et snapshots de ranking",
+          "text": "Simplifier le paiement crypto et ouvrir les accès automatiquement",
           "image": ""
         },
         {
-          "text": "Lancer en production et suivre l'adoption des 300 étudiants",
+          "text": "Protéger les contenus et automatiser le suivi pour libérer l'équipe",
           "image": ""
         }
       ],
-      "tags": [
-        "Fullstack",
-        "Quiz",
-        "Realtime",
-        "EdTech"
-      ],
-      "images": [],
-      "tagsEn": [
-        "Fullstack",
-        "Quiz",
-        "Realtime",
-        "EdTech"
-      ],
-      "titleEn": "TheSA Leagues · Quiz Competitions",
-      "gallery": [
-        {
-          "image": "/assets/gallery-0-0-Capture_d__cran_15-9-2026_164317_www.thesa.pro.jpg",
-          "caption": "Classement en temps réel",
-          "captionEn": "Real-time leaderboard"
-        },
-        {
-          "image": "/assets/gallery-0-1-Capture_d__cran_15-9-2026_165727_www.thesa.pro.jpg",
-          "caption": "Quiz chronométré",
-          "captionEn": "Timed quiz"
-        },
-        {
-          "image": "/assets/gallery-0-2-Capture_d__cran_15-9-2026_165411_www.thesa.pro.jpg",
-          "caption": "Cartes de révision",
-          "captionEn": "Revision cards"
-        },
-        {
-          "image": "/assets/gallery-0-3-Capture_d__cran_15-9-2026_165244_www.thesa.pro.jpg",
-          "caption": "Historique des tentatives",
-          "captionEn": "Attempt history"
-        }
-      ]
-    },
-    {
-      "slug": "trading-journal-mt5",
-      "title": "TheSA Trading Journal · Analyse MT5",
-      "category": "Fullstack Dev · Web App",
-      "year": "2026",
-      "thumbnail": "/assets/thumb-ChatGPT_Image_10_sept._2026__12_44_07.png",
-      "heroImage": "/assets/hero-ChatGPT_Image_10_sept._2026__12_44_07.png",
-      "heroColor": "#101010",
-      "description": "Le copilote de chaque trader de TheSA : journal de trades connecté MT5, métriques de risque en temps réel et plan de trading personnel.",
-      "descriptionEn": "The copilot of every TheSA trader: MT5-connected trade journal, real-time risk metrics and a personal trading plan.",
-      "challenge": "Un trader ouvre une position, ferme les yeux, espère. Sans journal, sans métriques, sans recul, il rejoue les mêmes erreurs chaque jour. La communauté TheSA comptait des dizaines de traders qui progressaient à l'aveugle, incapables de distinguer leur talent de leur chance.",
-      "challengeEn": "A trader opens a position, closes their eyes, hopes. Without a journal, without metrics, without hindsight, they repeat the same mistakes every day. TheSA's community had dozens of traders improving blindfolded, unable to tell their skill from their luck.",
-      "solution": "Un journal de trading intelligent : sélecteur de comptes MT5, opérations de balance, deals en attente, vue de performance globale, métriques de risque, distribution des profits, meilleures/pires trades et plan de trading éditable. Chaque trade devient une leçon.",
-      "solutionEn": "A smart trading journal: MT5 account selector, balance operations, pending deals, overall performance view, risk metrics, profit distribution, best/worst trades and an editable trading plan. Every trade becomes a lesson.",
       "results": [
-        "Vue consolidée multi-comptes MT5",
-        "Métriques de risque calculées en temps réel",
-        "Plan de trading personnalisé par compte",
-        "Historique complet des snapshots et positions"
-      ],
-      "flow": [
-        {
-          "text": "Analyse des besoins traders et des données MT5 disponibles",
-          "image": ""
-        },
-        {
-          "text": "Unifier les données MT5 : opérations, balances, deals en attente",
-          "image": ""
-        },
-        {
-          "text": "Dashboard performance (metrics, distributions, meilleures/pires trades)",
-          "image": ""
-        },
-        {
-          "text": "Plan de trading éditable et personnalisé par compte",
-          "image": ""
-        },
-        {
-          "text": "Snapshots et historique des positions",
-          "image": ""
-        },
-        {
-          "text": "Peaufiner la performance et accompagner le lancement",
-          "image": ""
-        }
+        "Un seul compte pour apprendre, s'entraîner et suivre ses robots",
+        "Des paiements simples, des accès qui s'ouvrent sans intervention",
+        "Des licences suivies automatiquement, un support plus réactif",
+        "Des contenus protégés et une information partagée par toute l'équipe"
       ],
       "tags": [
-        "MT5",
-        "Analytics",
-        "Risk",
-        "Fintech"
+        "Next.js 15",
+        "Flask",
+        "Node 22",
+        "AWS Lambda",
+        "PostgreSQL"
       ],
-      "images": [],
       "tagsEn": [
-        "MT5",
-        "Analytics",
-        "Risk",
-        "Fintech"
+        "Next.js 15",
+        "Flask",
+        "Node 22",
+        "AWS Lambda",
+        "PostgreSQL"
       ],
-      "titleEn": "TheSA Trading Journal · MT5 Analytics",
-      "gallery": [
+      "contributors": [
         {
-          "image": "",
-          "caption": "Dashboard performance MT5",
-          "captionEn": "MT5 performance dashboard"
+          "login": "UyohFx",
+          "name": "Uyoh Fx",
+          "color": "#21262d"
         },
         {
-          "image": "",
-          "caption": "Métriques de risque",
-          "captionEn": "Risk metrics"
+          "login": "eyanobing14",
+          "name": "ExauEyano",
+          "color": "#1f6feb"
         },
         {
-          "image": "",
-          "caption": "Distribution des profits",
-          "captionEn": "Profit distribution"
-        },
-        {
-          "image": "",
-          "caption": "Plan de trading",
-          "captionEn": "Trading plan"
-        }
-      ]
-    },
-    {
-      "slug": "annonces-publications",
-      "title": "TheSA Annonces · Publication de contenus",
-      "category": "Fullstack Dev · Web App",
-      "year": "2026",
-      "thumbnail": "/assets/thumb-ChatGPT_Image_12_sept._2026__00_h_08_min_24_s.jpg",
-      "heroImage": "/assets/hero-ChatGPT_Image_12_sept._2026__00_h_15_min_32_s.jpg",
-      "heroColor": "#1a1a1a",
-      "description": "Le canal officiel d'information de TheSA : un éditeur de contenus riches et modéré pour annoncer formations, maintenances et nouveautés à toute la communauté.",
-      "descriptionEn": "TheSA's official information channel: a rich, moderated content editor to announce courses, maintenance and news to the whole community.",
-      "challenge": "Une formation est annoncée dans un groupe Telegram, un changement de schedule dans un email, une maintenance sur Discord. Les infos vitales se noient dans 15 canaux. Certains membres ratent des cours critiques, pas par manque d'intérêt, mais par manque de visibilité.",
-      "challengeEn": "A course announced in a Telegram group, a schedule change in an email, maintenance on Discord. Vital information drowns across 15 channels. Some members miss critical courses, not from lack of interest, but from lack of visibility.",
-      "solution": "Un système d'annonces professionnel : éditeur de blocs riches (paragraphes, titres, images, vidéos, listes, boutons d'action), workflow de publication avec statuts, visibilité contrôlée par l'admin et pages de lecture dédiées, optimisées sur mobile.",
-      "solutionEn": "A professional announcement system: rich block editor (paragraphs, headings, images, videos, lists, action buttons), publishing workflow with statuses, admin-controlled visibility and dedicated reading pages, mobile-optimized.",
-      "results": [
-        "Éditeur riche par blocs : 7 types de contenus",
-        "Publication/masquage contrôlé par l'admin",
-        "Lecture fluide sur tous les appareils",
-        "Communications claires, zéro ambiguïté"
-      ],
-      "flow": [
-        {
-          "text": "Briefing : typologie des annonces et rôles (édition, modération)",
-          "image": ""
-        },
-        {
-          "text": "Concevoir la structure d'une publication et de ses blocs",
-          "image": ""
-        },
-        {
-          "text": "Éditeur de blocs : textes variés, images, vidéos, boutons",
-          "image": ""
-        },
-        {
-          "text": "Workflow de publication et statuts (brouillon → publié → masqué)",
-          "image": ""
-        },
-        {
-          "text": "Pages publiques d'annonces et détails",
-          "image": ""
-        },
-        {
-          "text": "Lancer sur les canaux quotidiens de la communauté",
-          "image": ""
-        }
-      ],
-      "tags": [
-        "CMS",
-        "Editor",
-        "Publishing",
-        "Community"
-      ],
-      "images": [],
-      "tagsEn": [
-        "CMS",
-        "Editor",
-        "Publishing",
-        "Community"
-      ],
-      "titleEn": "TheSA Announcements · Content Publishing",
-      "gallery": [
-        {
-          "image": "",
-          "caption": "Éditeur de blocs de contenu",
-          "captionEn": "Content block editor"
-        },
-        {
-          "image": "",
-          "caption": "Workflow de publication",
-          "captionEn": "Publishing workflow"
-        },
-        {
-          "image": "",
-          "caption": "Pages publiques",
-          "captionEn": "Public pages"
-        },
-        {
-          "image": "",
-          "caption": "Visibilité admin",
-          "captionEn": "Admin visibility"
-        }
-      ]
-    },
-    {
-      "slug": "programme-partenariat",
-      "title": "TheSA Programme de partenariat",
-      "category": "Fullstack Dev · Web App",
-      "year": "2026",
-      "thumbnail": "/assets/thumb-ChatGPT_Image_11_sept._2026__23_28_18.jpg",
-      "heroImage": "/assets/hero-ChatGPT_Image_11_sept._2026__23_h_46_min_50_s.jpg",
-      "heroColor": "#0f0f0f",
-      "description": "Le moteur de croissance communautaire de TheSA : les membres parrainent, suivent leurs références et sont récompensés en temps réel.",
-      "descriptionEn": "TheSA's community growth engine: members refer, track their referrals and get rewarded in real time.",
-      "challenge": "La meilleure publicité, c'est le bouche-à-oreille. Mais comment remercier ceux qui parrainent sans savoir combien ils ont apporté ? TheSA voyait ses membres recommander spontanément, sans aucun suivi, aucune reconnaissance, aucune raison de continuer.",
-      "challengeEn": "The best advertising is word of mouth. But how do you thank referrers when you can't even measure their impact? TheSA saw members recommending organically, with zero tracking, zero recognition, zero reason to keep going.",
-      "solution": "Une plateforme partenaire complète : dashboard temps réel avec statistiques, liste des références par utilisateur, activation du statut partenaire via vérification documentaire et suivi des paiements et commissions.",
-      "solutionEn": "A complete partner platform: real-time dashboard with statistics, per-user referral list, partner status activation via document verification, and payments and commissions tracking.",
-      "results": [
-        "Dashboard partenaire temps réel",
-        "Suivi transparent des références et conversions",
-        "Activation sécurisée avec vérification documentaire",
-        "Croissance communautaire organique"
-      ],
-      "flow": [
-        {
-          "text": "Définition du modèle de récompense et des règles d'éligibilité",
-          "image": ""
-        },
-        {
-          "text": "Structurer les données : partenaires, référencements, commissions",
-          "image": ""
-        },
-        {
-          "text": "Activer et suivre les références de bout en bout",
-          "image": ""
-        },
-        {
-          "text": "Dashboard partenaire (stats, liste, statuts)",
-          "image": ""
-        },
-        {
-          "text": "Module documents de vérification",
-          "image": ""
-        },
-        {
-          "text": "Valider le parcours complet et lancer",
-          "image": ""
-        }
-      ],
-      "tags": [
-        "Referrals",
-        "Dashboard",
-        "Payments",
-        "Community"
-      ],
-      "images": [],
-      "tagsEn": [
-        "Referrals",
-        "Dashboard",
-        "Payments",
-        "Community"
-      ],
-      "titleEn": "TheSA Partnership Program",
-      "gallery": [
-        {
-          "image": "",
-          "caption": "Dashboard temps réel",
-          "captionEn": "Real-time dashboard"
-        },
-        {
-          "image": "",
-          "caption": "Liste des références",
-          "captionEn": "Referrals list"
-        },
-        {
-          "image": "",
-          "caption": "Vérification documentaire",
-          "captionEn": "Document verification"
-        },
-        {
-          "image": "",
-          "caption": "Suivi des commissions",
-          "captionEn": "Commission tracking"
+          "login": "jobjunior14",
+          "color": "#6e7681",
+          "name": "Job Junior"
         }
       ]
     },
@@ -415,11 +416,6 @@
           "labelEn": "SYSCOHADA accounts"
         }
       ],
-      "keyVisual": {
-        "image": "",
-        "caption": "Clôture d’exercice : le moteur calcule RAN et reports à nouveau automatiquement.",
-        "captionEn": "Year-end close: the engine computes RAN and carried-forward balances automatically."
-      },
       "architecture": {
         "text": "Le principe tient en une phrase : la machine de l’entreprise garde ses chiffres en local et reste utilisable sans connexion, pendant que le cloud relie la machine du patron à celle du comptable pour qu’ils travaillent sur les mêmes données, en temps réel. Chaque montant est manipulé au centime, chaque écriture est numérotée et datée, et chaque action est tracée, on sait toujours qui a fait quoi.",
         "textEn": "The principle fits in one sentence: the company’s machine keeps its figures locally and stays usable offline, while the cloud connects the owner’s machine to the accountant’s so both work on the same data, in real time. Every amount is handled to the cent, every entry is numbered and dated, and every action is traceable, you always know who did what.",
@@ -451,38 +447,6 @@
           "image": ""
         }
       ],
-      "gallery": [
-        {
-          "image": "",
-          "caption": "Journal & écritures",
-          "captionEn": "Journal & entries"
-        },
-        {
-          "image": "",
-          "caption": "Balance des comptes",
-          "captionEn": "Trial balance"
-        },
-        {
-          "image": "",
-          "caption": "Bilan comparatif",
-          "captionEn": "Comparative balance sheet"
-        },
-        {
-          "image": "",
-          "caption": "CPC & analyse",
-          "captionEn": "Income statement & analysis"
-        },
-        {
-          "image": "",
-          "caption": "Plan comptable SYSCOHADA",
-          "captionEn": "SYSCOHADA chart of accounts"
-        },
-        {
-          "image": "",
-          "caption": "Collaboration & permissions",
-          "captionEn": "Collaboration & permissions"
-        }
-      ],
       "results": [
         "Chiffres exacts au centime, même quand la connexion coupe",
         "Le patron et le comptable voient les mêmes données, en temps réel",
@@ -501,7 +465,21 @@
         "Accounting",
         "OHADA"
       ],
-      "images": []
+      "images": [],
+      "role": "Frontend & Backend",
+      "roleEn": "Frontend & Backend",
+      "contributors": [
+        {
+          "login": "eyanobing14",
+          "name": "ExauEyano",
+          "color": "#1f6feb"
+        },
+        {
+          "login": "lubi-michel",
+          "color": "#21262d"
+        }
+      ],
+      "github": "https://github.com/eyanobing14/compta"
     }
   ],
   "designSubcategories": [

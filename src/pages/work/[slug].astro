@@ -26,24 +26,6 @@ const heroGridImages = [study.heroImage || study.thumbnail].filter(
   (src: string) => typeof src === 'string' && src.trim() !== ''
 );
 
-// ── Écrans clés — split into two marquee rows scrolling in opposite directions ──
-interface GalleryEntry {
-  item: { image?: string; caption?: string; captionEn?: string };
-  index: number;
-}
-const galleryEntries: GalleryEntry[] = ((study.gallery || []) as any[]).map(
-  (item, index) => ({ item, index })
-);
-// Alternate items between the two rows so both stay balanced whatever the count
-const galleryRows: GalleryEntry[][] = [
-  galleryEntries.filter((e) => e.index % 2 === 0),
-  galleryEntries.filter((e) => e.index % 2 === 1),
-].filter((row) => row.length > 0);
-// Repeat a row's items so one loop is wider than the viewport (seamless marquee)
-function loopRow<T>(row: T[]): T[] {
-  const repeats = Math.max(1, Math.ceil(6 / row.length));
-  return Array.from({ length: repeats }, () => row).flat();
-}
 ---
 
 <Layout title={`${study.title} · Portfolio`}>
@@ -66,6 +48,12 @@ function loopRow<T>(row: T[]): T[] {
           <span class="text-xs font-mono" style="color: var(--fg-muted);"
             >{study.year}</span
           >
+          <span
+            class="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider"
+            style="background: var(--fg); color: var(--bg);"
+          >
+            <span data-fr={study.role || 'Frontend & Backend'} data-en={study.roleEn || study.role || 'Frontend & Backend'}>{study.role || 'Frontend & Backend'}</span>
+          </span>
         </div>
         <h1
           class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-[-0.03em]"
@@ -86,6 +74,84 @@ function loopRow<T>(row: T[]): T[] {
                       </span>
                     ))}
         </div>
+        {(study.contributors?.length || study.site || study.github) && (
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            {study.contributors?.length && (
+              <div
+                class="w-full max-w-xs p-4 md:max-w-2xl md:p-6"
+                style="background: #0d1117; border: 1px solid #30363d;"
+              >
+                <div class="flex items-center gap-2 mb-3 md:mb-4 md:gap-2.5">
+                  <svg class="md:w-5 md:h-5" width="16" height="16" viewBox="0 0 16 16" fill="#e6edf3" aria-hidden="true">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
+                  </svg>
+                  <span class="text-sm md:text-base font-semibold" style="color: #e6edf3;">Contributors</span>
+                  <span class="text-[11px] md:text-xs px-2 py-0.5" style="background: rgba(110,118,129,0.4); color: #e6edf3;">{study.contributors.length}</span>
+                </div>
+                <div class="md:grid md:grid-cols-2 md:gap-x-6">
+                {study.contributors.map((c: any) => (
+                  <div class="flex items-center gap-2 py-1.5 md:py-2 md:gap-3">
+                    <span
+                      class="w-7 h-7 md:w-10 md:h-10 flex items-center justify-center text-[10px] md:text-sm font-semibold shrink-0 uppercase"
+                      style={`background: ${c.color || '#21262d'}; color: #fff; border: 1px solid #30363d;`}
+                    >{String(c.login || c.name || '').slice(0, 2)}</span>
+                    <span class="text-sm md:text-base font-semibold" style="color: #e6edf3;">{c.login}</span>
+                    {c.name && <span class="text-sm md:text-base" style="color: #8b949e;">{c.name}</span>}
+                  </div>
+                ))}
+                </div>
+                {(study.github || study.site) && (
+                  <div class="mt-3 md:mt-4 pt-3 md:pt-4 flex flex-wrap items-center gap-2 md:gap-3" style="border-top: 1px solid #30363d;">
+                    {study.github && (
+                      <a
+                        href={study.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center text-xs md:text-sm font-medium px-3 py-1.5 md:px-4 md:py-2 no-underline transition-all"
+                        style="background: #ffffff; border: 1px solid #ffffff; color: #0d1117;"
+                      >
+                        <span data-fr="Code GitHub ↗" data-en="GitHub code ↗">Code GitHub ↗</span>
+                      </a>
+                    )}
+                    {study.site && (
+                      <a
+                        href={study.site}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center text-xs md:text-sm font-medium px-3 py-1.5 md:px-4 md:py-2 no-underline transition-all"
+                        style="background: #21262d; border: 1px solid #30363d; color: #e6edf3;"
+                      >
+                        <span data-fr="Voir le site ↗" data-en="View the site ↗">Voir le site ↗</span>
+                      </a>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
+            {study.site && !study.contributors?.length && (
+              <a
+                href={study.site}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs sm:text-sm font-medium px-4 py-2 no-underline transition-all"
+                style="background: var(--fg); color: var(--bg);"
+              >
+                <span data-fr="Voir le site ↗" data-en="View the site ↗">Voir le site ↗</span>
+              </a>
+            )}
+            {study.github && !study.contributors?.length && (
+              <a
+                href={study.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs sm:text-sm px-4 py-2 no-underline transition-all"
+                style="color: var(--fg); border: 1px solid var(--border-strong);"
+              >
+                <span data-fr="Code GitHub ↗" data-en="GitHub code ↗">Code GitHub ↗</span>
+              </a>
+            )}
+          </div>
+        )}
       </Container>
     </section>
 
@@ -213,39 +279,6 @@ function loopRow<T>(row: T[]): T[] {
       </Container>
     </section>
 
-    <!-- Key visual (full-width) -->
-    {
-      study.keyVisual && (study.keyVisual.image || study.keyVisual.caption) && (
-        <section class="section" style="background: var(--bg-raised);">
-          <Container>
-            <figure>
-              {study.keyVisual.image ? (
-                <PortfolioImage
-                  src={study.keyVisual.image}
-                  alt={study.keyVisual.caption || ''}
-                  class="w-full aspect-video object-cover"
-                  style="border: 1px solid var(--border);"
-                  loading="lazy"
-                />
-              ) : (
-                <div
-                  class="w-full aspect-video relative overflow-hidden flex items-center justify-center"
-                  style="border: 1px solid var(--border); background: var(--bg-raised);"
-                >
-                  <span class="font-mono text-sm uppercase tracking-widest opacity-20" style="color: var(--fg);">Visuel clé</span>
-                </div>
-              )}
-              {study.keyVisual.caption && (
-                <figcaption class="mt-3 font-mono text-xs uppercase tracking-wider" style="color: var(--fg-muted);">
-                  <span data-fr={study.keyVisual.caption} data-en={study.keyVisual.captionEn || study.keyVisual.caption}>{study.keyVisual.caption}</span>
-                </figcaption>
-              )}
-            </figure>
-          </Container>
-        </section>
-      )
-    }
-
     <!-- Architecture -->
     {
       study.architecture && (study.architecture.text || (study.architecture.stack && study.architecture.stack.length)) && (
@@ -308,76 +341,6 @@ function loopRow<T>(row: T[]): T[] {
 
     <div class="section-divider" aria-hidden="true"></div>
 
-    <!-- Gallery -->
-    {
-      study.gallery && study.gallery.length > 0 && (
-        <section class="section">
-          <Container>
-            <h2 class="text-xl md:text-2xl font-bold leading-tight" style="color: var(--fg);">
-              Écrans clés.
-            </h2>
-
-            <!-- Two rows, opposite directions, staggered start delay -->
-            <div class="kg-marquee-stack" aria-label="Écrans clés">
-              {galleryRows.map((row, rowIndex) => (
-              <div
-                class="kg-row"
-                style={`--kg-delay: ${rowIndex % 2 === 1 ? '1.1s' : '0.35s'};`}
-              >
-                <div
-                  class={`kg-track${rowIndex % 2 === 1 ? ' kg-track--reverse' : ''}`}
-                >
-                  <!-- .kg-slide carries the drag offset, the track keeps the CSS loop -->
-                  <div class="kg-slide">
-                  {[0, 1].map((copy) =>
-                    loopRow(row).map((entry, i) => (
-                      <figure
-                        class="kg-item group"
-                        data-kg-gallery-open={entry.item.image ? '' : undefined}
-                        data-kg-caption={entry.item.caption || undefined}
-                        data-kg-caption-en={entry.item.captionEn || entry.item.caption || undefined}
-                        role={entry.item.image ? 'button' : undefined}
-                        tabindex={entry.item.image && copy === 0 && i < row.length ? '0' : undefined}
-                        aria-hidden={copy === 1 || i >= row.length ? 'true' : undefined}
-                      >
-                        {entry.item.image ? (
-                          <PortfolioImage
-                            src={entry.item.image}
-                            alt={entry.item.caption || ''}
-                            class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
-                            loading="lazy"
-                            sizes="(min-width: 1024px) 30vw, 70vw"
-                          />
-                        ) : (
-                          <div
-                            class="w-full aspect-video relative overflow-hidden flex items-center justify-center"
-                          >
-                            <span
-                              class="font-mono text-xs uppercase tracking-widest opacity-20"
-                              style="color: var(--fg);">Écran {String(entry.index + 1).padStart(2, "0")}</span
-                            >
-                          </div>
-                        )}
-                        <figcaption class="kg-caption">
-                          <span
-                            data-fr={entry.item.caption}
-                            data-en={entry.item.captionEn || entry.item.caption}
-                          >{entry.item.caption}</span
-                          >
-                        </figcaption>
-                      </figure>
-                    ))
-                  )}
-                  </div>
-                </div>
-              </div>
-            ))}
-            </div>
-          </Container>
-        </section>
-      )
-    }
-
     <!-- CTA -->
     <section class="section" style="border-top: 1px solid var(--border);">          <Container class="text-center">
         <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold" style="color: var(--fg);">
@@ -429,132 +392,6 @@ function loopRow<T>(row: T[]): T[] {
       grid-template-rows: auto;
       gap: 0.75rem;
     }
-  }
-
-  /* ── Écrans clés — 2 rows scrolling in opposite directions ── */
-  .kg-marquee-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    margin-top: 2rem;
-  }
-  @media (min-width: 768px) {
-    .kg-marquee-stack {
-      gap: 1rem;
-      margin-top: 3rem;
-    }
-  }
-  .kg-row {
-    overflow: hidden;
-  }
-  .kg-track {
-    display: flex;
-    width: max-content;
-    animation: kg-scroll-left 90s linear infinite;
-    /* small start delay so the rows don't all move off the beat */
-    animation-delay: var(--kg-delay, 0s);
-    will-change: transform;
-  }
-  .kg-track--reverse {
-    animation: kg-scroll-right 90s linear infinite;
-    animation-delay: var(--kg-delay, 0s);
-  }
-  .kg-item {
-    flex: 0 0 auto;
-    width: clamp(200px, 26vw, 380px);
-    /* uniform gap keeps the loop seamless: translateX(-50%) === one copy */
-    margin: 0 1rem 0 0;
-    border: 0;
-    background: transparent;
-    overflow: hidden;
-  }
-  .kg-marquee-stack .kg-item {
-    position: relative;
-    width: clamp(260px, 32vw, 480px);
-  }
-  .kg-marquee-stack .kg-item[data-kg-gallery-open] {
-    cursor: zoom-in;
-  }
-  .kg-marquee-stack .kg-item[data-kg-gallery-open]:focus-visible {
-    outline: 2px solid var(--fg);
-    outline-offset: 4px;
-  }
-  .kg-marquee-stack .kg-item > img,
-  .kg-marquee-stack .kg-item > picture img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-  }
-  .kg-marquee-stack .kg-item::after {
-    position: absolute;
-    inset: 35% 0 0;
-    content: "";
-    pointer-events: none;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent);
-  }
-  .kg-caption {
-    display: block;
-    padding: 0.7rem 1rem;
-    font-family: var(--font-mono);
-    font-size: 0.95rem;
-    line-height: 1.4;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--fg-muted);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .kg-marquee-stack .kg-caption {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    z-index: 1;
-    padding: 1.25rem 1rem 0.9rem;
-    border: 0;
-    color: #fff;
-  }
-  @media (max-width: 767px) {
-    .kg-marquee-stack .kg-caption {
-      padding: 0.85rem 0.7rem 0.6rem;
-      font-size: 0.68rem;
-      letter-spacing: 0.04em;
-    }
-  }
-  @keyframes kg-scroll-left {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
-  }
-  @keyframes kg-scroll-right {
-    from {
-      transform: translateX(-50%);
-    }
-    to {
-      transform: translateX(0);
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .kg-track {
-      animation: none;
-      transform: translateX(0);
-    }
-  }
-
-  /* ── Swipe / drag the rows ── */
-  .kg-slide {
-    display: flex;
-    width: max-content;
-    will-change: transform;
-  }
-  .kg-row {
-    user-select: none;
-    -webkit-user-select: none;
   }
 
   /* ── Hero lightbox ── */
@@ -675,19 +512,6 @@ function loopRow<T>(row: T[]): T[] {
       max-width: none;
     }
   }
-  /* Key screens carousel inside the lightbox */
-  .kg-modal-carousel {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-  .kg-modal-carousel .kg-item {
-    width: clamp(150px, 17vw, 230px);
-  }
-  .kg-modal-carousel .kg-caption {
-    padding: 0.5rem 0.75rem;
-    font-size: 0.625rem;
-  }
   .kg-modal-close {
     position: fixed;
     top: 1.25rem;
@@ -709,87 +533,11 @@ function loopRow<T>(row: T[]): T[] {
 </style>
 
 <script>
-  // ── Écrans clés — swipe / drag to browse the rows ──
-  function initKeyScreenDrag() {
-    document.querySelectorAll<HTMLElement>('.kg-row').forEach((row) => {
-      if (row.dataset.dragReady === '1') return;
-      const slide = row.querySelector<HTMLElement>('.kg-slide');
-      if (!slide) return;
-      row.dataset.dragReady = '1';
-
-      let offset = 0;
-      let startX = 0;
-      let startOffset = 0;
-      let dragging = false;
-      let copyWidth = 0;
-
-      const apply = () => {
-        if (!copyWidth) return;
-        // keep the offset inside (-copy, 0] — the row repeats every copy
-        let value = offset % copyWidth;
-        if (value > 0) value -= copyWidth;
-        offset = value;
-        slide.style.transform = `translate3d(${value}px, 0, 0)`;
-      };
-
-      row.addEventListener('pointerdown', (event) => {
-        if (event.pointerType === 'mouse' && event.button !== 0) return;
-        copyWidth = slide.scrollWidth / 2;
-        if (!copyWidth) return;
-        dragging = true;
-        startX = event.clientX;
-        startOffset = offset;
-        row.classList.add('kg-row--dragging');
-        try {
-          row.setPointerCapture(event.pointerId);
-        } catch {
-          /* capture unavailable — drag still works while the pointer stays over the row */
-        }
-      });
-
-      row.addEventListener(
-        'pointermove',
-        (event) => {
-          if (!dragging) return;
-          offset = startOffset + (event.clientX - startX);
-          apply();
-          if (event.cancelable) event.preventDefault();
-        },
-        { passive: false }
-      );
-
-      const endDrag = (event: PointerEvent) => {
-        if (!dragging) return;
-        dragging = false;
-        row.classList.remove('kg-row--dragging');
-        try {
-          row.releasePointerCapture(event.pointerId);
-        } catch {
-          /* already released */
-        }
-      };
-
-      row.addEventListener('pointerup', endDrag);
-      row.addEventListener('pointercancel', endDrag);
-    });
-  }
-
   // ── Hero image — lightbox with a blurred backdrop ──
   function initHeroLightbox() {
     const modal = document.getElementById('kg-hero-modal');
     if (!modal || modal.dataset.ready === '1') return;
     modal.dataset.ready = '1';
-    const modalImage = modal.querySelector<HTMLImageElement>('[data-kg-modal-image] img');
-    const modalTitle = modal.querySelector<HTMLElement>('[data-kg-modal-title]');
-
-    const setGalleryImage = (trigger: HTMLElement) => {
-      const source = trigger.querySelector<HTMLImageElement>('img');
-      if (!source || !modalImage) return;
-      modalImage.src = source.currentSrc || source.src;
-      modalImage.removeAttribute('srcset');
-      modalImage.alt = source.alt;
-      if (modalTitle) modalTitle.textContent = trigger.dataset.kgCaption || '';
-    };
 
     const setOpen = (open: boolean) => {
       modal.dataset.state = open ? 'open' : 'closed';
@@ -806,19 +554,6 @@ function loopRow<T>(row: T[]): T[] {
 
     document.querySelectorAll<HTMLElement>('[data-kg-modal-open]').forEach((el) => {
       el.addEventListener('click', () => setOpen(true));
-    });
-    document.querySelectorAll<HTMLElement>('[data-kg-gallery-open]').forEach((el) => {
-      const openGalleryImage = () => {
-        setGalleryImage(el);
-        setOpen(true);
-      };
-      el.addEventListener('click', openGalleryImage);
-      el.addEventListener('keydown', (event) => {
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          openGalleryImage();
-        }
-      });
     });
     modal.querySelectorAll<HTMLElement>('[data-kg-modal-close]').forEach((el) => {
       el.addEventListener('click', () => setOpen(false));

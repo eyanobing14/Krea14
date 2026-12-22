@@ -63,11 +63,14 @@ async function optimizeImage(inputPath, name) {
     : name.replace(/\.[^.]+$/, '.jpg');
   const outputPath = path.join(path.dirname(inputPath), outputName);
   if (!isSvg) {
-    await sharp(inputPath)
+    const buffer = await sharp(inputPath)
       .resize({ width: 2000, withoutEnlargement: true })
       .jpeg({ quality: 95, mozjpeg: true })
-      .toFile(outputPath);
-    fs.unlinkSync(inputPath);
+      .toBuffer();
+    const tmpPath = outputPath + '.tmp';
+    fs.writeFileSync(tmpPath, buffer);
+    fs.renameSync(tmpPath, outputPath);
+    if (outputPath !== inputPath) fs.unlinkSync(inputPath);
   }
   return { outputName, outputPath };
 }

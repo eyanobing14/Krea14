@@ -176,6 +176,7 @@ export const T: Record<string, string> = {
   // ── Contact form options ──
   "Branding / Identité visuelle": "Branding / Visual Identity",
   "Développement Frontend": "Frontend Development",
+  "Développement Fullstack": "Full-stack Development",
   "Autre": "Other",
   "$1,000 +": "$1,000 +",
 
@@ -184,7 +185,6 @@ export const T: Record<string, string> = {
   "Image du projet": "Project image",
   "Comment ce projet a été abordé.": "How this project was approached.",
   "L'architecture.": "Architecture.",
-  "Écrans clés.": "Key screens.",
   "Projet suivant?": "Next project?",
   "Voir tous les projets": "View all projects",
   "Démarrer un projet": "Start a project",

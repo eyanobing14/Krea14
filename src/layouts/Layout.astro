@@ -1,7 +1,10 @@
 ---
+import 'lenis/dist/lenis.css';
 import '../styles/global.css';
 import LiquidCursor from '../components/LiquidCursor.astro';
 import GSAPSetup from '../components/GSAPSetup.astro';
+import Preloader from '../components/Preloader.astro';
+import SmoothScroll from '../components/SmoothScroll.astro';
 
 interface Props {
   title?: string;
@@ -71,7 +74,7 @@ const {
         addressCountry: 'BI',
         addressLocality: 'Gitega'
       },
-      knowsAbout: ['UI/UX Design', 'Graphic Design', 'Web Development', 'Frontend Development']
+      knowsAbout: ['UI/UX Design', 'Graphic Design', 'Web Development', 'Full-stack Development']
     })} />
     <!-- Prevent FOUC: apply theme before paint -->
     <script is:inline>
@@ -87,6 +90,10 @@ const {
       })();
     </script>
     <style>
+      html.is-loading,
+      html.is-loading body {
+        overflow: hidden;
+      }
       /* Hide default cursor globally — custom cursor handles interaction */
       @media (pointer: fine) {
         *, *::before, *::after {
@@ -96,9 +103,11 @@ const {
     </style>
   </head>
   <body>
+    <Preloader />
     <a href="#main-content" class="skip-link">Aller au contenu principal</a>
     <LiquidCursor />
     <slot />
     <GSAPSetup />
+    <SmoothScroll />
   </body>
 </html>

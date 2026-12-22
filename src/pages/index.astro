@@ -36,7 +36,7 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
               <span class="hero-scroll-sep" aria-hidden="true">·</span>
               <span class="hero-scroll-text">UI/UX Design</span>
               <span class="hero-scroll-sep" aria-hidden="true">·</span>
-              <span class="hero-scroll-text">Frontend Development</span>
+              <span class="hero-scroll-text">Fullstack Development</span>
               <span class="hero-scroll-sep" aria-hidden="true">·</span>
               <span class="hero-scroll-text">Logo Design</span>
               <span class="hero-scroll-sep" aria-hidden="true">·</span>
@@ -46,7 +46,7 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
               <span class="hero-scroll-sep">·</span>
               <span class="hero-scroll-text">UI/UX Design</span>
               <span class="hero-scroll-sep">·</span>
-              <span class="hero-scroll-text">Frontend Development</span>
+              <span class="hero-scroll-text">Fullstack Development</span>
               <span class="hero-scroll-sep">·</span>
               <span class="hero-scroll-text">Logo Design</span>
               <span class="hero-scroll-sep">·</span>
@@ -109,46 +109,60 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
             class="hero-metrics flex flex-wrap gap-6 sm:gap-10 md:gap-14 min-w-0 animate-in"
             style="--delay: 0.3s;"
           >
-            <div>
-              <div
-                class="font-mono text-2xl md:text-3xl font-semibold tabular-nums"
-                style="color: var(--fg);"
-              >
-                50+
+            <div class="flex flex-col gap-4">
+              <div>
+                <div
+                  class="font-mono text-2xl md:text-3xl font-semibold tabular-nums"
+                  style="color: var(--fg);"
+                >
+                  2+
+                </div>
+                <div
+                  class="mt-1 text-xs uppercase tracking-widest font-mono"
+                  style="color: var(--fg-muted);"
+                >
+                  ans d'expérience
+                </div>
               </div>
-              <div
-                class="mt-1 text-xs uppercase tracking-widest font-mono"
-                style="color: var(--fg-muted);"
-              >
-                projets livrés
-              </div>
-            </div>
-            <div>
-              <div
-                class="font-mono text-2xl md:text-3xl font-semibold tabular-nums"
-                style="color: var(--fg);"
-              >
-                5+
-              </div>
-              <div
-                class="mt-1 text-xs uppercase tracking-widest font-mono"
-                style="color: var(--fg-muted);"
-              >
-                ans d'expérience
-              </div>
-            </div>
-            <div>
-              <div
-                class="font-mono text-2xl md:text-3xl font-semibold tabular-nums"
-                style="color: var(--fg);"
-              >
-                30+
-              </div>
-              <div
-                class="mt-1 text-xs uppercase tracking-widest font-mono"
-                style="color: var(--fg-muted);"
-              >
-                clients satisfaits
+              <div class="hero-logo-marquee">
+                <div class="hero-logo-track">
+                  <div class="hero-logo-group">
+                    <a href="https://thesa.pro/" target="_blank" rel="noopener noreferrer" aria-label="TheSA" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-thesa.png" alt="TheSA" class="hero-logo-dark h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-thesa-light.png" alt="TheSA" class="hero-logo-light h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://algokrea.com/" target="_blank" rel="noopener noreferrer" aria-label="AlgoKrea" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-algokrea.png" alt="AlgoKrea" class="hero-logo-dark h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-algokrea-light.png" alt="AlgoKrea" class="hero-logo-light h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://github.com/eyanobing14/compta" target="_blank" rel="noopener noreferrer" aria-label="EasyCompta" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-easycompta-dark.svg" alt="EasyCompta" class="hero-logo-dark h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-easycompta.svg" alt="EasyCompta" class="hero-logo-light h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://kwetu-krea-eight.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="KwetuKrea" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-kwetukrea-dark.svg" alt="KwetuKrea" class="hero-logo-dark h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-kwetukrea.svg" alt="KwetuKrea" class="hero-logo-light h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                    </a>
+                  </div>
+                  <div class="hero-logo-group" aria-hidden="true">
+                    <a href="https://thesa.pro/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-thesa.png" alt="" class="hero-logo-dark h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-thesa-light.png" alt="" class="hero-logo-light h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://algokrea.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-algokrea.png" alt="" class="hero-logo-dark h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-algokrea-light.png" alt="" class="hero-logo-light h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://github.com/eyanobing14/compta" target="_blank" rel="noopener noreferrer" tabindex="-1" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-easycompta-dark.svg" alt="" class="hero-logo-dark h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-easycompta.svg" alt="" class="hero-logo-light h-9 md:h-10 w-auto object-contain" loading="lazy" />
+                    </a>
+                    <a href="https://kwetu-krea-eight.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="inline-flex items-center no-underline opacity-80 transition-opacity duration-200 hover:opacity-100">
+                      <img src="/assets/logo-kwetukrea-dark.svg" alt="" class="hero-logo-dark h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                      <img src="/assets/logo-kwetukrea.svg" alt="" class="hero-logo-light h-7 md:h-8 w-auto object-contain" loading="lazy" />
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -257,6 +271,17 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
                     </span>
                   </p>
                   <div class="mt-3 flex flex-wrap gap-1.5">
+                    <span
+                      class="px-2.5 py-1 text-[11px] font-mono uppercase tracking-wider"
+                      style="background: var(--fg); color: var(--bg);"
+                    >
+                      <span
+                        data-fr={study.role || "Frontend & Backend"}
+                        data-en={study.roleEn || study.role || "Frontend & Backend"}
+                      >
+                        {study.role || "Frontend & Backend"}
+                      </span>
+                    </span>
                     {study.tags?.slice(0, 3).map((tag: string, i: number) => (
                       <span
                         class="px-2.5 py-1 text-[11px] font-mono uppercase tracking-wider"
@@ -396,7 +421,7 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
                         />
                       </g>
                     )}
-                    {service.title === "Développement Frontend" && (
+                    {service.title === "Développement Fullstack" && (
                       <g>
                         <text
                           x="8"
@@ -704,6 +729,50 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
 </Layout>
 
 <style>
+  .hero-logo-marquee {
+    overflow: hidden;
+    width: 100%;
+    max-width: 22rem;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  }
+  .hero-logo-track {
+    display: flex;
+    width: max-content;
+    animation: hero-logo-scroll 18s linear infinite;
+  }
+  .hero-logo-marquee:hover .hero-logo-track {
+    animation-play-state: paused;
+  }
+  .hero-logo-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding-right: 2rem;
+    flex-shrink: 0;
+  }
+  @keyframes hero-logo-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-logo-track {
+      animation: none;
+    }
+  }
+  .hero-logo-light {
+    display: none;
+  }
+  :global([data-theme="light"]) .hero-logo-dark {
+    display: none;
+  }
+  :global([data-theme="light"]) .hero-logo-light {
+    display: inline;
+  }
   /* ── Horizontal scroll text ── */
   .hero-scroll-track {
     display: flex;

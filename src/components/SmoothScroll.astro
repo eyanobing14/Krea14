@@ -1,0 +1,61 @@
+---
+// SmoothScroll — défilement fluide avec Lenis, synchronisé avec GSAP ScrollTrigger
+---
+<script>
+  import Lenis from 'lenis';
+  import gsap from 'gsap';
+  import ScrollTrigger from 'gsap/ScrollTrigger';
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  function initLenis() {
+    const w = window as any;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (w.__lenis) return;
+
+    const lenis = new Lenis({
+      duration: 1.1,
+      smoothWheel: true,
+      wheelMultiplier: 0.9,
+      touchMultiplier: 1.4,
+    });
+    w.__lenis = lenis;
+
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+    gsap.ticker.lagSmoothing(0);
+
+    // Pause le scroll tant que le preloader est visible
+    if (document.documentElement.classList.contains('is-loading')) {
+      lenis.stop();
+      window.addEventListener(
+        'preloader:done',
+        () => {
+          lenis.start();
+          ScrollTrigger.refresh();
+        },
+        { once: true }
+      );
+    }
+
+    // Liens d'ancre internes
+    document.addEventListener('click', (e) => {
+      const link = (e.target as HTMLElement).closest('a[href^="#"]') as HTMLAnchorElement | null;
+      if (!link) return;
+      const id = link.getAttribute('href');
+      if (!id || id === '#') return;
+      const target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      lenis.scrollTo(target as HTMLElement, { offset: -90 });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLenis);
+  } else {
+    initLenis();
+  }
+</script>
