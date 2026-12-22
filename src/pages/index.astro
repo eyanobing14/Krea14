@@ -6,7 +6,6 @@ import Footer from "../components/Footer.astro";
 import ScrollReveal from "../components/ScrollReveal.astro";
 import Container from "../components/Container.astro";
 import PortfolioImage from "../components/PortfolioImage.astro";
-import TrustedBy from "../components/TrustedBy.astro";
 
 const profile = data.profile as typeof data.profile & { taglineEn?: string };
 const services = data.services || [];
@@ -674,11 +673,6 @@ const caseStudies = (data.caseStudies || []).slice(0, 3);
         </div>
       </Container>
     </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- Ils nous ont fait confiance — preuve sociale juste avant l'appel à l'action -->
-    <TrustedBy />
 
     <div class="section-divider" aria-hidden="true"></div>
 
